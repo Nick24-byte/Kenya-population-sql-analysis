@@ -75,3 +75,20 @@ where area_sq_km = NULL -- this returns nothing = NULL means unknown so SQL has 
 
 SELECT * from COUNTY
 where area_sq_km IS NULL -- this returns all five counties. This asks if this value is missing
+INSERT INTO county_population (county_id, census_year, male, female, Intersex,  total_population, household)
+VALUES
+(1, 2019, 610257, 598046, 30, 378422, 1208333),
+(2, 2019, 425121, 441681, 18, 173176, 866820),
+(3, 2019, 704089, 749673, 25, 298472, 1453787),
+(22, 2019, 1187146, 1230454, 135, 795241, 2417735),
+(47, 2019, 2192452, 2204376, 254, 1506888, 4397073)
+
+select * from county_population
+-- create ALIAS calculatedtotalpopulation and see whether it matches total population column 
+select county_id, male, female, intersex, (male + female + intersex) as calculatedtotalpop, total_population from county_population
+
+--use update clause to change county 47 intersex population from 254 to 245
+update county_population
+set Intersex=245
+where county_id=47 AND census_year= 2019
+
