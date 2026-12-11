@@ -37,3 +37,41 @@ where age<30
 --Show everyone who is not Female.
 select id, first_name, last_name, gender from people 
 where gender != 'female'
+
+--CREATING COUNTY AND COUNTY_POPULATION 
+
+--creating the counties table  
+create table COUNTY (
+County_ID int PRIMARY KEY, 
+County_name VARCHAR (50) NOT NULL, 
+Province VARCHAR (50),
+area_sq_km DECIMAL (10,2)
+)
+
+--inserting data into county table
+
+INSERT INTO COUNTY(County_ID, County_name, Province) VALUES
+(1, 'Mombasa', 'Coast'),
+(2, 'Kisumu', 'Nyanza'),
+(3, 'Machakos', 'Eastern'),
+(22, 'Kiambu', 'Central'),
+(47, 'Nairobi', 'Nairobi')
+
+--creating county population table 
+create table county_population (
+record_id INT IDENTITY (1,1) PRIMARY KEY,
+county_id INT NOT NULL FOREIGN KEY REFERENCES COUNTY (County_Id), -- links the county_population table to the county table. 
+census_year INT NOT NULL, -- not null means this column should not have empties
+male INT, 
+female INT, 
+Intersex INT, 
+total_population INT, 
+household INT
+)
+
+select * from COUNTY
+select * from COUNTY
+where area_sq_km = NULL -- this returns nothing = NULL means unknown so SQL has nothing to return
+
+SELECT * from COUNTY
+where area_sq_km IS NULL -- this returns all five counties. This asks if this value is missing
