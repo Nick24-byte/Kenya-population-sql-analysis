@@ -21,9 +21,10 @@ To ensure the accuracy of my totals, I created an alias, calculatedtotalpop, to 
 i used the UPDATE command to change the intersex population for county 47 to 245. 
 <img width="902" height="565" alt="image" src="https://github.com/user-attachments/assets/57aa20f6-d0bb-4ece-9256-714232d34612" />
 When dealing with several tables, sometimes, it is necessary to join them in order to display and summarize data. Therefore, for the population analysis, i joined the county and county population tables using county_id, which is the foreign key in the county_population table.
-
 <img width="813" height="370" alt="image" src="https://github.com/user-attachments/assets/33e94c2e-8ae1-46de-8d07-95f9b3b734b7" />
 
+One of the objectives after joining the tables was to Show each county's name, former province and total population, sorted from largest to smallest population.
+<img width="725" height="282" alt="image" src="https://github.com/user-attachments/assets/3feb3076-f1f4-4bba-8b29-7247ac9175f5" />
 
 
 
