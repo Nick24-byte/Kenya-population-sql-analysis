@@ -122,3 +122,11 @@ select county.County_name, county_population.total_population
 from COUNTY -- this is the first table 
 inner join county_population -- this is the second table 
 on county.County_ID=county_population.county_id --this is the matching rule 
+
+--Homework2: Show the county name and number of households for counties with more than 300,000 households.
+select county.county_name, county_population.household 
+from county
+inner join county_population
+on county.County_ID= county_population.county_id
+where household>300000
+order by household desc
