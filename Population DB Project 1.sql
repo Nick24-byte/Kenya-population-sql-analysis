@@ -91,4 +91,34 @@ select county_id, male, female, intersex, (male + female + intersex) as calculat
 update county_population
 set Intersex=245
 where county_id=47 AND census_year= 2019
+--Lesson 5 : Sorting and Summarizing 
+-- Order By 
 
+select county_id, total_population 
+from county_population
+order by total_population desc
+--asc is from the smallest to the largest
+--desc is from the largest to the smallest 
+
+--AGGREGATE FUNCTIONS 
+select * from county_population
+select count (*) from county_population -- this counts the number of rows 
+select count (household) from county_population-- this skips rows with nulls
+
+select county_id, total_population
+from county_population
+order by total_population
+
+select sum(female) as totalfemale from county_population
+
+select AVG(household) from county_population
+
+select count(*) from county_population
+
+select count (household) from county_population
+
+-- Lesson 6: JOIN, Connecting my Tables 
+select county.County_name, county_population.total_population
+from COUNTY -- this is the first table 
+inner join county_population -- this is the second table 
+on county.County_ID=county_population.county_id --this is the matching rule 
