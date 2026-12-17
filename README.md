@@ -26,5 +26,8 @@ When dealing with several tables, sometimes, it is necessary to join them in ord
 One of the objectives after joining the tables was to Show each county's name, former province and total population, sorted from largest to smallest population.
 <img width="725" height="282" alt="image" src="https://github.com/user-attachments/assets/3feb3076-f1f4-4bba-8b29-7247ac9175f5" />
 
+Still on sorting, the other objective was to sort county names and households with numbers above 300,000
+<img width="534" height="256" alt="image" src="https://github.com/user-attachments/assets/7686756c-6319-4f8b-803b-5a1e304297aa" />
+
 
 
