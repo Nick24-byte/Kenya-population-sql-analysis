@@ -29,5 +29,14 @@ One of the objectives after joining the tables was to Show each county's name, f
 Still on sorting, the other objective was to sort county names and households with numbers above 300,000
 <img width="534" height="256" alt="image" src="https://github.com/user-attachments/assets/7686756c-6319-4f8b-803b-5a1e304297aa" />
 
+Still focusing on joining tables and extracting data. also added a new table revealing the former provinces and their new capitals. joinin tables allowed data to be analyzed and assess through avg and sum for households and top population 
+<img width="844" height="115" alt="image" src="https://github.com/user-attachments/assets/c781dc62-fe6e-4211-9d6d-27998d940b1d" />
+<img width="745" height="131" alt="image" src="https://github.com/user-attachments/assets/e296ecc6-eee2-44e2-94eb-e6d98376bc7c" />
+<img width="1039" height="126" alt="image" src="https://github.com/user-attachments/assets/5943c770-5a4f-4162-977d-2cbc4badf459" />
+<img width="474" height="270" alt="image" src="https://github.com/user-attachments/assets/5addf011-c48c-494a-874e-9cfec874e331" />
+<img width="781" height="243" alt="image" src="https://github.com/user-attachments/assets/b26ca549-275e-4068-aab1-d02bdc60d171" />
+<img width="965" height="137" alt="image" src="https://github.com/user-attachments/assets/eb1f3d68-e395-4077-b500-59406cde9ca1" />
+
+
 
 
