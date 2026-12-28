@@ -130,3 +130,66 @@ inner join county_population
 on county.County_ID= county_population.county_id
 where household>300000
 order by household desc
+SELECT county.County_name, county_population.total_population
+from COUNTY
+left join county_population
+on county.County_ID=county_population.county_id
+where total_population is Null
+
+-- plus join summaries: The objective is to find the total population of all counties in the Coast Province 
+select sum (county_population.total_population) as coastal_total
+from county
+inner join county_population
+on county.County_ID=county_population.county_id
+where Province='Coast'
+
+--find the average number of households for counties whose total population is over 1,200,000
+select * from county_population
+select * from COUNTY
+
+select avg(household) as average_number_County from county_population 
+where total_population>1200000
+
+--showing the most populated county's name using TOP 1 and order by 
+select TOP 1 county_population.total_population, county.County_name -- TOP is a limiter for rows. TOP 1 selects the top row
+FROM county_population
+inner join county
+on county_population.county_id= county.County_ID
+order by total_population desc -- order from the largest to smallest, allowing us to get the most populated county's name using TOP limiter
+
+--Adding a New Table 'province' and their capitals 
+
+create table province (
+province_name nvarchar (50) primary key,
+capital nvarchar (50)
+)
+
+insert into province (province_name, capital) values
+('Coast', 'Mombasa'),
+('Central', 'Nyeri'),
+('Eastern', 'Embu'),
+('Nyanza', 'Kisumu'),
+('Nairobi', 'Nairobi'),
+('Rift Valley', 'Nakuru')
+
+select * from province
+-- show each county's name, province and the province's capital
+select county.County_name, county.Province, province.capital
+from COUNTY
+inner join province 
+on county.Province= province.province_name
+
+--Show each county's name, province, capital and total population.
+select county.County_name, county.Province, province.capital, county_population.total_population
+from county
+inner join province -- this joins the county table to the province table
+on county.province= province.province_name
+inner join county_population -- this joins the formed table to the county-population table 
+on county.County_ID= county_population.county_id
+
+--Find which provinces have no counties in your county table.
+select county.County_name, province.province_name
+from province
+left join county-- this keeps all rows from the left table matched or not and is used to keep everything from the main table. 
+on county.Province=province.province_name
+where county.County_ID is null
